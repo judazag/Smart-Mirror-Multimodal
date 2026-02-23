@@ -1,0 +1,9 @@
+opencv-python
+deepface
+pyttsx3
+SpeechRecognition
+numpy
+tf-keras
+pyaudio
+ultralytics
+pyqt5
