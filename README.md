@@ -1,39 +1,44 @@
-# Smart Mirror Multimodal: AI-Powered Assistant
+# 🪞 Smart Mirror Multimodal: Interacción Empática e Inteligencia Artificial
 
-Este proyecto es un sistema de **Espejo Inteligente** que integra Visión Artificial y Procesamiento de Lenguaje Natural para una interacción humano-computador avanzada. El sistema no solo reconoce al usuario, sino que entiende su contexto emocional y responde mediante voz y cambios visuales dinámicos.
+Este proyecto desarrolla un **Espejo Inteligente** capaz de comprender y responder a la voz y la emoción del usuario. A diferencia de los sistemas visuales convencionales, esta solución integra computación afectiva para crear una experiencia de usuario (UX) personalizada y envolvente.
 
-## Demostración en Video (Full Experience)
-[![Watch the Demo](https://img.youtube.com/vi/TU_VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=TU_VIDEO_ID)
-*Haz clic para ver el video con audio: Comandos de voz, respuestas del sistema y transiciones en tiempo real.*
-
-## Funcionalidades en Acción
-Aquí puedes ver los módulos principales del sistema funcionando de manera independiente:
-
-| Análisis Facial & Emociones | Filtros de Visión Artifical |
+## 📺 Evidencia de Funcionamiento
+* **Video Demostrativo:** [Ver en Youtube](https://youtu.be/LjvK27SUABk)
+* **Demos Rápidas:**
+  
+| Análisis Facial & Emoción | Filtros de Imagen (Matriz de Píxeles) |
 |:---:|:---:|
-| ![Análisis Facial](assets/analisis_facial.gif) | ![Filtros Dinámicos](assets/filtros.gif) |
-| *Detección de edad, género y humor con DeepFace* | *Suite de 10 filtros procesados con OpenCV* |
+| ![Análisis Facial](assets/GIF1.gif) | ![Filtros Dinámicos](assets/GIF2.gif) |
 
-| Interacción por Voz | Modos Día/Noche |
-|:---:|:---:|
-| ![Comandos de Voz](assets/voz.gif) | ![Cambio de Interfaz](assets/modos.gif) |
-| *Reconocimiento de comandos y respuesta TTS* | *Adaptación de colores según ambiente y emoción* |
+## 🚀 Justificación y Contexto
+En la era de la IA, las interfaces deben ser más naturales. Este sistema cumple con los principios de **interacción humano-máquina (HCI)** al procesar simultáneamente:
+1.  **Visión:** Detección y análisis biométrico.
+2.  **Audio:** Procesamiento de comandos de lenguaje natural.
+3.  **Afectividad:** Respuesta empática basada en el estado de ánimo.
 
-## Stack Tecnológico
-- **IA & Visión:** YOLOv8 (Detección), DeepFace (Análisis), OpenCV (Filtros).
-- **Voz:** Google Speech Recognition & Pyttsx3.
-- **Interfaz:** PyQt5 con arquitectura Multithreading (para evitar latencia).
-- **Hardware:** Raspberry Pi / Laptop, Monitor LED, Vidrio Bidireccional.
+## 🛠️ Stack Tecnológico e Integración (Talleres)
+El proyecto consolida los conocimientos adquiridos en el curso mediante la integración de:
 
-## Arquitectura de Software
-El sistema utiliza un modelo de concurrencia donde la **GUI**, el **reconocimiento de voz** y el **procesamiento de imágenes** corren en hilos separados para garantizar que el video nunca se detenga mientras el espejo "piensa".
+* **Visión Artificial:** YOLO para detección de rostros y OpenCV para gestión de video en vivo (Taller 1).
+* **Procesamiento de Imágenes:** Implementación de filtros personalizados (Sepia, Lápiz, Térmico) tratando la imagen como una matriz de píxeles y aplicando convoluciones (Talleres 5 y 6).
+* **Deep Learning:** Análisis de edad, género y emoción mediante la librería **DeepFace**.
+* **Interfaces Multimodales:** Reconocimiento de voz local y sínteis de habla (TTS) con `speech_recognition` y `pyttsx3` (Talleres 2 y 3).
+* **Diseño Visual:** Dashboard centralizado en **PyQt5** que adapta su colorimetría según la percepción emocional (Talleres 4 y 7).
+
+## 🧠 Arquitectura y Funcionamiento
+El sistema opera bajo una arquitectura modular y multihilo para garantizar fluidez:
 
 
 
-## Instalación Rápida
-1. Clonar: `git clone https://github.com/tu-usuario/smart-mirror-multimodal.git`
-2. Instalar dependencias: `pip install -r requirements.txt`
-3. Ejecutar: `python src/main.py`
+1.  **Entrada:** Captura de frames (OpenCV) + Escucha activa (Microphone).
+2.  **Procesamiento:** * Hilo A: Inferencia de YOLO y DeepFace sobre el rostro.
+    * Hilo B: Análisis de comandos de voz para ejecutar acciones (filtros, hora, modos).
+3.  **Salida:** Actualización de la GUI y respuesta auditiva empática.
+
+## 📈 Conclusiones
+* **Desafío Técnico:** La coordinación de hilos concurrentes para evitar bloqueos en la interfaz gráfica durante la inferencia de modelos pesados.
+* **Potencial:** Aplicabilidad directa en domótica, salud mental (monitoreo de ánimo) y retail inteligente.
 
 ---
-**Desarrollado por:** Juan Camilo Daza Gutiérrez
+**Desarrollado por:** Juan Camilo Daza Gutiérrez  
+*Ingeniería de Sistemas - Universidad Nacional de Colombia*
