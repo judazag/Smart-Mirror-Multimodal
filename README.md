@@ -8,7 +8,7 @@ Este proyecto desarrolla un **Espejo Inteligente** capaz de comprender y respond
   
 | Análisis Facial & Emoción | Filtros de Imagen (Matriz de Píxeles) |
 |:---:|:---:|
-| ![Análisis Facial](assets/GIF1.gif) | ![Filtros Dinámicos](assets/GIF3.gif) |
+| ![Análisis Facial](assets/GIF1.gif) | ![Filtros Dinámicos](assets/GIF4.gif) |
 
 ## Justificación y Contexto
 En la era de la IA, las interfaces deben ser más naturales. Este sistema cumple con los principios de **interacción humano-máquina (HCI)** al procesar simultáneamente:
